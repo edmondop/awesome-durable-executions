@@ -24,6 +24,7 @@ if you prefer)
 - [rewindable](https://github.com/milad-ahmd/rewindable)
 - [Submilli](https://submilli.ai/)
 - [Temporal](https://temporal.io/)
+- [Troupekit](https://github.com/ChaoticQubit/troupekit)
 - [Workhorse](https://workhorse.run/)
 
 # Higher level products built on top of Durable Executions
