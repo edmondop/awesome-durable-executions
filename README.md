@@ -115,6 +115,7 @@ Some of this examples are available in multiple programming languages, for simpl
 - [LedgerGuard - plan-bound approvals and execution keys so retried AI-agent side effects do not run twice (TypeScript, Postgres, pre-1.0)](https://github.com/Val1-IT/Arvanta-Ledgerguard)
 - [Diagrid agent integrations](https://docs.dapr.io/developing-ai/agent-integrations/) - run AI agents as Dapr Workflows so a run resumes after a crash; packages for Microsoft Agent Framework (.NET), LangGraph, Deep Agents, Strands Agents, CrewAI, Google ADK, Claude Agent SDK, OpenAI Agents SDK, Pydantic AI and HolmesGPT (commercial, BSL 1.1).
 - [Solid Objects](https://github.com/cardmagic/solid-objects-js) - SQL-backed virtual actors for Node.js and Rails (npm and RubyGems): one owner per entity, competing commands run in order, retried commands do not repeat effects, follow-up work commits with the state change, and per-entity timers. State stays in SQLite, PostgreSQL, or MySQL.
+- [Call4Agents](https://github.com/salahmakboul/call4agents) - Records each approved agent action before it runs, so a crash and resume does not repeat it (e.g. pay twice). Python, Apache-2.0.
 
 # Online communities
 
