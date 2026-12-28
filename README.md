@@ -99,6 +99,7 @@ Some of this examples are available in multiple programming languages, for simpl
 - [Distributed Asynchronous Await • A new programming model for distributed applications - by D. Tornow]( https://youtu.be/hofEKFZtBj8?si=io6OTVU0g8OM19M2)
 - [Quarkus Temporal YouTube](https://youtu.be/XICZxuaeYwI)
 - [Moving from AWS Lambda to DBOS: Embracing Truly Serverless Development](https://www.tmg.io/insights/articles/moving-to-dbos/)
+- [Lambda durable functions: Real implementation notes](https://depot.dev/blog/lambda-durable-implementation)
 - [Exactly-Once Event Processing Made Easy with Apache Kafka and DBOS](https://www.dbos.dev/blog/exactly-once-apache-kafka-processing)
 - [Persistent Serverless State Machines with XState and Restate](https://restate.dev/blog/persistent-serverless-state-machines-with-xstate-and-restate/)
 - [Understanding Durable Executions in Hatchet](https://docs.hatchet.run/home/features/durable-execution)
