@@ -117,6 +117,7 @@ Some of this examples are available in multiple programming languages, for simpl
 - [Diagrid agent integrations](https://docs.dapr.io/developing-ai/agent-integrations/) - run AI agents as Dapr Workflows so a run resumes after a crash; packages for Microsoft Agent Framework (.NET), LangGraph, Deep Agents, Strands Agents, CrewAI, Google ADK, Claude Agent SDK, OpenAI Agents SDK, Pydantic AI and HolmesGPT (commercial, BSL 1.1).
 - [Solid Objects](https://github.com/cardmagic/solid-objects-js) - SQL-backed virtual actors for Node.js and Rails (npm and RubyGems): one owner per entity, competing commands run in order, retried commands do not repeat effects, follow-up work commits with the state change, and per-entity timers. State stays in SQLite, PostgreSQL, or MySQL.
 - [Call4Agents](https://github.com/salahmakboul/call4agents) - Records each approved agent action before it runs, so a crash and resume does not repeat it (e.g. pay twice). Python, Apache-2.0.
+- [Approval-bound Change Gateway](https://github.com/ms1ny-hue/approval-bound-change-gateway) - Node.js and SQLite reference for approval tied to a record revision, transactional outbox receipts, independent consumer deduplication, and stale or uncertain updates. MIT.
 
 # Online communities
 
