@@ -25,6 +25,7 @@ if you prefer)
 - [rewindable](https://github.com/milad-ahmd/rewindable)
 - [Submilli](https://submilli.ai/)
 - [Temporal](https://temporal.io/)
+- [Tangle Workflows](https://docs.tangle.tools/sandbox/workflows)
 - [Troupekit](https://github.com/ChaoticQubit/troupekit)
 - [Workhorse](https://workhorse.run/)
 
